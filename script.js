@@ -131,7 +131,7 @@ function renderPagination() {
         return;
     }
 
-    let btnHtml = `<span class="page-counter">Page ${currentPage} of ${totalPages}</span>`;
+    let btnHtml = `<span style="display:none;" class="page-counter">Page ${currentPage} of ${totalPages}</span>`;
     btnHtml += `<div class="btn-group">`;
 
     if (currentPage > 1) {

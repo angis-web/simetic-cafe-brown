@@ -210,7 +210,7 @@ body {
     background: #F5E6D3; 
 }
 
-.contact h2 {
+.contact h2, .about-text h2 {
     text-align: center;
     color: #502a01;
     margin-bottom: 30px;
@@ -219,7 +219,8 @@ body {
 .about-container, 
 .contact-container {
     display: flex; 
-    align-items: center; 
+    align-items: center;
+    flex-direction: column; 
     gap: 40px;
     /* border: black solid 2px; */
 }
